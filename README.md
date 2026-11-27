@@ -7,13 +7,26 @@
 </p>
 
 <p align="center">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1E2B45?style=flat-square&amp;logo=typescript&amp;logoColor=9EC5FF">
-  <img alt="React" src="https://img.shields.io/badge/React-1E2B45?style=flat-square&amp;logo=react&amp;logoColor=8BE8FF">
-  <img alt="Vue" src="https://img.shields.io/badge/Vue-17352E?style=flat-square&amp;logo=vuedotjs&amp;logoColor=82ECC0">
-  <img alt="Nuxt" src="https://img.shields.io/badge/Nuxt-17352E?style=flat-square&amp;logo=nuxt&amp;logoColor=82ECC0">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="38" alt="TypeScript" title="TypeScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="38" alt="React" title="React">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="38" alt="Next.js" title="Next.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="38" alt="Vue.js" title="Vue.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxt/nuxt-original.svg" height="38" alt="Nuxt" title="Nuxt">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="38" alt="Node.js" title="Node.js">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="38" alt="Python" title="Python">
 </p>
 
-I build accessible component systems and data-heavy interfaces. My work spans real-time trading dashboards, clinic operations, and reusable UI for e-commerce.
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="38" alt="HTML5" title="HTML5">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="38" alt="CSS3" title="CSS3">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="38" alt="JavaScript" title="JavaScript">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="38" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="38" alt="Bootstrap" title="Bootstrap">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuetify/vuetify-original.svg" height="38" alt="Vuetify" title="Vuetify">
+  <img src="https://pinia.vuejs.org/logo.svg" height="38" alt="Pinia" title="Pinia">
+</p>
+
+I combine frontend team leadership with full-stack development, focusing on accessible component systems and data-heavy interfaces. My work spans real-time trading dashboards, clinic operations, and reusable UI for e-commerce.
 
 <p align="center">
   <a href="https://matinasafaei.vercel.app/">↗ Portfolio</a> ·
