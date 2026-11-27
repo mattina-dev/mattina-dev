@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/profile-name.svg" width="450" alt="Matina Safaei">
+  <img src="./assets/profile-name-sparkles.svg" width="450" alt="Matina Safaei">
 </h1>
 
 <p align="center">
