@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="43" viewBox="0 0 570 43" role="img" aria-labelledby="title">
+  <title id="title">Frontend Team Lead · Full-Stack Developer</title>
+  <style>
+    .lead { fill: #924d34; }
+    .separator { fill: #96735c; }
+    .developer { fill: #75503a; }
+    @media (prefers-color-scheme: dark) {
+      .lead { fill: #f5b58a; }
+      .separator { fill: #c79271; }
+      .developer { fill: #f5dbbe; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      text { animation: settle .55s ease-out; }
+    }
+    @keyframes settle {
+      from { opacity: .75; transform: translateY(3px); }
+    }
+  </style>
+  <text x="285" y="29" text-anchor="middle" font-family="system-ui, sans-serif" font-size="25" font-weight="650" xml:space="preserve"><tspan class="lead">Frontend Team Lead</tspan><tspan class="separator"> · </tspan><tspan class="developer">Full-Stack Developer</tspan></text>
+</svg>

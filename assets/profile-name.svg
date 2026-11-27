@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="68" viewBox="0 0 450 68" role="img" aria-labelledby="title">
+  <title id="title">Matina Safaei</title>
+  <style>
+    .start { stop-color: #8a422e; }
+    .middle { stop-color: #a95d32; }
+    .end { stop-color: #825238; }
+    .glint { stop-color: #6b301e; }
+    @media (prefers-color-scheme: dark) {
+      .start { stop-color: #ffe2c1; }
+      .middle { stop-color: #f1ab75; }
+      .end { stop-color: #d99373; }
+      .glint { stop-color: #fff9ef; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion { display: none; }
+    }
+  </style>
+  <defs>
+    <text id="name" x="225" y="53" text-anchor="middle" font-family="system-ui, sans-serif" font-size="58" font-weight="750" letter-spacing="-1.5">Matina Safaei</text>
+    <linearGradient id="copper">
+      <stop class="start"/>
+      <stop class="middle" offset=".55"/>
+      <stop class="end" offset="1"/>
+    </linearGradient>
+    <linearGradient id="shine">
+      <stop class="glint" stop-opacity="0"/>
+      <stop class="glint" offset=".5" stop-opacity=".55"/>
+      <stop class="glint" offset="1" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="letters">
+      <use href="#name"/>
+    </clipPath>
+  </defs>
+  <use href="#name" fill="url(#copper)"/>
+  <g class="motion" clip-path="url(#letters)">
+    <rect x="-100" width="90" height="68" fill="url(#shine)">
+      <animate attributeName="x" from="-100" to="450" begin=".25s" dur=".9s" fill="freeze"/>
+    </rect>
+  </g>
+</svg>

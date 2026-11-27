@@ -1,6 +1,10 @@
-<h1 align="center">Matina Safaei</h1>
+<h1 align="center">
+  <img src="./assets/profile-name.svg" width="450" alt="Matina Safaei">
+</h1>
 
-<p align="center"><strong>Frontend Team Lead · Full-Stack Developer</strong></p>
+<p align="center">
+  <img src="./assets/profile-role.svg" width="570" alt="Frontend Team Lead · Full-Stack Developer">
+</p>
 
 <p align="center">
   <a href="https://matinasafaei.vercel.app/">Portfolio</a> ·
@@ -10,7 +14,7 @@
 
 ## About me
 
-I lead frontend development and build features across the stack. My work focuses on products with complex workflows and dense data, where accessibility, responsiveness, and clear feedback are part of getting the feature right.
+**I lead frontend development and build features across the stack.** My work focuses on products with complex workflows and dense data, where accessibility, responsiveness, and clear feedback are part of getting the feature right.
 
 As a team lead, I focus on making technical decisions clear, breaking complex features into work the team can review, and building shared components when multiple screens need the same behavior. Working across the stack helps me connect those interface decisions to the APIs and data they depend on.
 
@@ -24,7 +28,7 @@ As a team lead, I focus on making technical decisions clear, breaking complex fe
 
 ### Matiq UI
 
-A TypeScript component library with a shared Web Components core and integrations for React and Vue. The core owns each component’s interaction logic so keyboard navigation and focus behavior stay consistent across frameworks.
+**A TypeScript component library** with a shared Web Components core and integrations for React and Vue. The core owns each component’s interaction logic so keyboard navigation and focus behavior stay consistent across frameworks.
 
 The date picker supports Jalali and Gregorian calendars, date ranges, and disabled dates. Cross-framework tests check behavior in the wrappers, and Playwright checks keyboard and focus interactions in Chromium.
 
@@ -32,7 +36,7 @@ The date picker supports Jalali and Gregorian calendars, date ranges, and disabl
 
 ### Real-time trading dashboard
 
-An interactive demo built with Nuxt and TypeScript that shows how a frontend handles a bursty market feed. It separates incoming ticks from rendering and publishes snapshots to the interface in batches.
+**An interactive Nuxt and TypeScript demo** that shows how a frontend handles a bursty market feed. It separates incoming ticks from rendering and publishes snapshots to the interface in batches.
 
 The demo lets you switch between batched and per-tick rendering and compare the number of interface updates under the same simulated feed.
 
