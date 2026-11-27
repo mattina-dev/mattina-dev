@@ -3,7 +3,7 @@
 <p align="center"><strong>Frontend engineer · Accessible UI &amp; real-time dashboards</strong></p>
 
 <p align="center">
-  <img src="./assets/profile-signal.svg" width="840" alt="Violet and teal market signal">
+  <img src="./assets/profile-signal.svg" width="840" alt="Animated market chart in espresso and caramel tones">
 </p>
 
 <p align="center">
