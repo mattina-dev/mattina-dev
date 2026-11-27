@@ -5,11 +5,27 @@
     .middle { stop-color: #a95d32; }
     .end { stop-color: #825238; }
     .glint { stop-color: #6b301e; }
+    .sparkle {
+      fill: #a95d32;
+      opacity: .8;
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .accent { fill: #825238; }
     @media (prefers-color-scheme: dark) {
       .start { stop-color: #ffe2c1; }
       .middle { stop-color: #f1ab75; }
       .end { stop-color: #d99373; }
       .glint { stop-color: #fff9ef; }
+      .sparkle { fill: #f5b58a; }
+      .accent { fill: #ffe2c1; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .sparkle { animation: twinkle 1.1s ease-in-out 3; }
+      .sparkle-right { animation-delay: .35s; }
+    }
+    @keyframes twinkle {
+      50% { opacity: 1; transform: scale(1.28) rotate(18deg); }
     }
     @media (prefers-reduced-motion: reduce) {
       .motion { display: none; }
@@ -31,6 +47,10 @@
       <use href="#name"/>
     </clipPath>
   </defs>
+  <path class="sparkle" d="M28 13L31 21L39 24L31 27L28 35L25 27L17 24L25 21Z"/>
+  <circle class="accent" cx="42" cy="14" r="2.5"/>
+  <path class="sparkle sparkle-right" d="M422 23L425 31L433 34L425 37L422 45L419 37L411 34L419 31Z"/>
+  <circle class="accent" cx="408" cy="46" r="2.5"/>
   <use href="#name" fill="url(#copper)"/>
   <g class="motion" clip-path="url(#letters)">
     <rect x="-100" width="90" height="68" fill="url(#shine)">
